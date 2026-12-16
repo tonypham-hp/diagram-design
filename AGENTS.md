@@ -2,7 +2,7 @@
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before changing anything. It has the gate suite and the rules for each kind of change. This file covers the parts of adding a diagram that agents keep missing.
 
-## Adding a diagram type or variant
+## Adding a diagram type or variant            
 
 Follow "Adding a new diagram type" in CONTRIBUTING.md. The suite fails until these are done:
 
