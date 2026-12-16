@@ -1,4 +1,4 @@
-# Privacy Policy
+# Privacy Policy 
 
 Diagram Design is published by LittleMight (Cathryn Lavery). This policy covers the Diagram Design plugin and skill in every host it is installed in, including ChatGPT, Codex, and Claude Code.
 
