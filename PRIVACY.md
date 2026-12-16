@@ -35,5 +35,5 @@ LittleMight retains no data, because it receives none. Diagrams you generate and
 - Uninstall the plugin at any time from your agent.
 
 ## Changes and contact
-
+   
 Changes to this policy are published here with a new effective date, and the full history is in this repository's git log. Ask questions in [GitHub issues](https://github.com/cathrynlavery/diagram-design/issues). Report security problems privately, as described in [SECURITY.md](SECURITY.md).
