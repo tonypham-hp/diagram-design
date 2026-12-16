@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/hero/hero-dark.webp">
